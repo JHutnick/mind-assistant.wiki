@@ -5,7 +5,9 @@ The icanhazdadjoke API serves as a collection of jokes in a variety of formats. 
 # API Response
 
 text/html – HTML response (default)
+
 application/json – JSON response
+
 text/plain – Plain text response
 
 # User Manual
