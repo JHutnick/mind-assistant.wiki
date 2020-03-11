@@ -15,12 +15,15 @@ text/plain – Plain text response
 icanhazdadjoke Documentation
 
 GET https://icanhazdadjoke.com/
+
 This is the default fetch for the API and will return a random dad joke.
 
 For example:
+
 https://icanhazdadjoke.com/
 
 Will return: 
+
 {
 "id": "R7UfaahVfFd",
 "joke": "My dog used to chase people on a bike a lot. It got so bad      I had to take his bike away.",
@@ -41,12 +44,15 @@ Will return:
 }
 
 GET https://icanhazdadjoke.com/search
+
 This will search for dad jokes and return 20 results.
 
 For example:
+
 https://icanhazdadjoke.com/search
 
 Will return:
+
 {
   "current_page": 1,
   "limit": 20,
