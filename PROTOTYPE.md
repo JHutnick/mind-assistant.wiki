@@ -22,14 +22,14 @@ For example:
 
 https://icanhazdadjoke.com/
 
-Will return: {
-
+Will return: 
+    {
     "id": "R7UfaahVfFd", 
 
     "joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.", 
 
     "status": 200
-}
+    }
 
 
 **GET** https://icanhazdadjoke.com/j/<joke_id>
