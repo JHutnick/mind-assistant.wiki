@@ -1,12 +1,15 @@
-Overview
+# Overview
+
 The icanhazdadjoke API serves as a collection of jokes in a variety of formats. The system provides a means to fetch a random joke, a specific joke or jokes in a variety of formats.
 
-API Response
+# API Response
+
 text/html – HTML response (default)
 application/json – JSON response
 text/plain – Plain text response
 
-User Manual
+# User Manual
+
 icanhazdadjoke Documentation
 
 GET https://icanhazdadjoke.com/
