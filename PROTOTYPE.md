@@ -23,25 +23,19 @@ For example:
 https://icanhazdadjoke.com/
 
 Will return: 
-
 {
-"id": "R7UfaahVfFd",
-"joke": "My dog used to chase people on a bike a lot. It got so bad      I had to take his bike away.",
-  	"status": 200
+"id": "R7UfaahVfFd", "joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.", "status": 200
 }
 
 GET https://icanhazdadjoke.com/j/<joke_id>
+
 This will return a specific dad joke.
 
 For example:
+
 https://icanhazdadjoke.com/R7UfaahVfFd
 
-Will return: 
-{
-  	"id": "R7UfaahVfFd",
-"joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.",
-  	"status": 200
-}
+Will return: { "id": "R7UfaahVfFd", "joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.", "status": 200 }
 
 GET https://icanhazdadjoke.com/search
 
