@@ -74,13 +74,12 @@ Will return:
         { 
         "id": "usrcaMuszd", 
         "joke": "What's the worst thing about ancient history class? The teachers tend to Babylon."
-        }
-        ], 
-        "search_term": "", 
-        "status": 200, 
-        "total_jokes": 307, 
-        "total_pages": 15 
-        }
+        }], 
+    "search_term": "", 
+    "status": 200, 
+    "total_jokes": 307, 
+    "total_pages": 15 
+    }
 
 **GET** https://icanhazdadjoke.com/search?term=<search_term>
 
@@ -91,10 +90,21 @@ For example:
 https://icanhazdadjoke.com/search?term=hipster
 
 Will return:
-{ "current_page": 1, "limit": 20, "next_page": 1, "previous_page": 1, "results": [
-    { "id": "GlGBIY0wAAd", "joke": "How much does a hipster weigh? An instagram."
-    },
-    { "id": "xc21Lmbxcib", "joke": "How did the hipster burn the roof of his mouth? He ate the pizza before it was cool."
+    { 
+    "current_page": 1, 
+    "limit": 20, 
+    "next_page": 1, 
+    "previous_page": 1, 
+    "results": [{ 
+        "id": "GlGBIY0wAAd", 
+        "joke": "How much does a hipster weigh? An instagram."
+        },
+        { 
+        "id": "xc21Lmbxcib", 
+        "joke": "How did the hipster burn the roof of his mouth? He ate the pizza before it was cool."
+        }], 
+    "search_term": "hipster", 
+    "status": 200, 
+    "total_jokes": 2, 
+    "total_pages": 1
     }
-  ], "search_term": "hipster", "status": 200, "total_jokes": 2, "total_pages": 1
-}
