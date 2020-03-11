@@ -41,16 +41,15 @@ For example:
 
 https://icanhazdadjoke.com/R7UfaahVfFd
 
-Will return: { 
+Will return:
 
-"id": "R7UfaahVfFd", 
+    {
+    "id": "R7UfaahVfFd", 
 
-"joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.", 
+    "joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.", 
 
-"status": 200 
-
-}
-
+    "status": 200
+    } 
 
 **GET** https://icanhazdadjoke.com/search
 
