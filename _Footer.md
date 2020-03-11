@@ -1,0 +1,1 @@
+[PROTOTYPE](https://github.com/JHutnick/mind-assistant/wiki/PROTOTYPE)
