@@ -14,7 +14,7 @@ text/plain – Plain text response
 
 icanhazdadjoke Documentation
 
-GET https://icanhazdadjoke.com/
+**GET** https://icanhazdadjoke.com/
 
 This is the default fetch for the API and will return a random dad joke.
 
@@ -28,7 +28,7 @@ Will return:
 }
 
 
-GET https://icanhazdadjoke.com/j/<joke_id>
+**GET** https://icanhazdadjoke.com/j/<joke_id>
 
 This will return a specific dad joke.
 
@@ -39,7 +39,7 @@ https://icanhazdadjoke.com/R7UfaahVfFd
 Will return: { "id": "R7UfaahVfFd", "joke": "My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.", "status": 200 }
 
 
-GET https://icanhazdadjoke.com/search
+**GET** https://icanhazdadjoke.com/search
 
 This will search for dad jokes and return 20 results.
 
@@ -57,7 +57,7 @@ Will return:{ "current_page": 1, "limit": 20, "next_page": 2, "previous_page": 1
   ], "search_term": "", "status": 200, "total_jokes": 307, "total_pages": 15 }
 
 
-GET https://icanhazdadjoke.com/search?term=<search_term>
+**GET** https://icanhazdadjoke.com/search?term=<search_term>
 
 This will search through the jokes and return jokes that match the search term.
 
